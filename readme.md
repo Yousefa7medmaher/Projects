@@ -1,11 +1,11 @@
-# Full-Stack Automatic Number Plate Recognition (ANPR) System
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="ANPR parking dashboard. The web side of the plate reader: entry and exit logs, parking zones and user accounts."/></p>
 
 ![ANPR System Logs](assets/logs.png)
 - [View the project python anpr logic on GitHub](https://github.com/Yousefa7medmaher/ANPR-CheckIn-Out-)
-## Overview
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Overview
 This project is a full-stack Automatic Number Plate Recognition (ANPR) system designed to detect and process vehicle license plates. It uses Python, OpenCV for image processing, Roboflow for dataset management, and integrates with a PHP-based backend and a frontend built using HTML, CSS, and JavaScript. The project also includes a relational database for storing vehicle entry/exit logs, plate information, and more.
 
-## Features
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Features
 * **Vehicle Number Plate Recognition**: Detects and recognizes vehicle number plates using OpenCV and Roboflow.
 * **Data Entry and Exit Logs**: Tracks and stores vehicle entry and exit times with an associated license plate.
 * **Database Integration**: MySQL database stores vehicle records, entry logs, and other relevant data.
@@ -13,7 +13,7 @@ This project is a full-stack Automatic Number Plate Recognition (ANPR) system de
 * **User Authentication**: Secure login and admin panel to manage records.
 * **Responsive Design**: Frontend built with HTML, CSS, and JavaScript, ensuring compatibility with various devices.
 
-## Tech Stack
+## <img src="./.github/assets/icon-tech.svg" width="30" align="top" alt=""/> Tech Stack
 * **Backend**: PHP (Laravel)
 * **Frontend**: HTML, CSS, JavaScript
 * **Database**: MySQL (Relational Database)
@@ -21,7 +21,7 @@ This project is a full-stack Automatic Number Plate Recognition (ANPR) system de
 * **Version Control**: Git, GitHub
 * **Deployment**: Docker (optional for deployment)
 
-## Setup Instructions
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Setup Instructions
 
 ### Prerequisites
 * **PHP**: Install PHP 7.4 or higher.
@@ -81,21 +81,21 @@ python process_image.py
 * Access the Website:
    * Open your browser and navigate to `http://localhost:8000` to view the ANPR system in action.
 
-## Usage
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> Usage
 * **Admin Panel**: You can manage and view vehicle logs, track entries/exits, and update vehicle records.
 * **Image Upload**: Upload vehicle images to process and extract number plate information.
 * **Vehicle Entry/Exit**: Record the vehicle's entry and exit times along with the number plate recognition results.
 
-## Future Enhancements
+## <img src="./.github/assets/icon-roadmap.svg" width="30" align="top" alt=""/> Future Enhancements
 * **Real-Time Camera Integration**: Add live camera feed for real-time vehicle tracking and number plate recognition.
 * **Mobile App**: Develop a mobile application using Flutter for accessing the ANPR system on mobile devices.
 * **Enhanced Security**: Implement multi-factor authentication and stronger access control.
 
-## Contributing
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Contributing
 * Fork this repository.
 * Create a new branch.
 * Implement your changes.
 * Submit a pull request.
 
-## License
+## <img src="./.github/assets/icon-license.svg" width="30" align="top" alt=""/> License
 This project is licensed under the MIT License - see the LICENSE file for details.
